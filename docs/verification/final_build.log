@@ -1,0 +1,83 @@
+[  7%] Building C object CMakeFiles/altair_core.dir/src/arinc429.c.o
+[  7%] Building C object CMakeFiles/altair_core.dir/src/arinc429_channel.c.o
+[  5%] Building C object third_party/FreeRTOS-Kernel/portable/CMakeFiles/freertos_kernel_port.dir/ThirdParty/GCC/Posix/port.c.o
+[  7%] Building C object third_party/FreeRTOS-Kernel/portable/CMakeFiles/freertos_kernel_port.dir/ThirdParty/GCC/Posix/utils/wait_for_event.c.o
+/home/sankara/ALTAIR/third_party/FreeRTOS-Kernel/portable/ThirdParty/GCC/Posix/port.c:55: warning: "__USE_GNU" redefined
+   55 |     #define __USE_GNU
+      | 
+In file included from /usr/include/x86_64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/limits.h:26,
+                 from /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h:205,
+                 from /usr/lib/gcc/x86_64-linux-gnu/13/include/syslimits.h:7,
+                 from /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h:34,
+                 from /home/sankara/ALTAIR/third_party/FreeRTOS-Kernel/portable/ThirdParty/GCC/Posix/portmacro.h:39,
+                 from /home/sankara/ALTAIR/third_party/FreeRTOS-Kernel/portable/ThirdParty/GCC/Posix/port.c:52:
+/usr/include/features.h:409: note: this is the location of the previous definition
+  409 | # define __USE_GNU      1
+      | 
+[ 11%] Building C object CMakeFiles/altair_core.dir/src/arinc429_timing.c.o
+[ 13%] Building C object CMakeFiles/altair_core.dir/src/health.c.o
+[ 11%] Building C object CMakeFiles/altair_core.dir/src/arinc429_tx.c.o
+[ 16%] Building C object CMakeFiles/altair_core.dir/src/diagnostics.c.o
+[ 16%] Building C object CMakeFiles/altair_core.dir/src/afdx.c.o
+[ 16%] Built target freertos_kernel_port
+[ 18%] Building C object CMakeFiles/altair_core.dir/src/afdx_redundancy.c.o
+[ 20%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/croutine.c.o
+[ 24%] Building C object CMakeFiles/altair_core.dir/src/voter.c.o
+[ 24%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/event_groups.c.o
+[ 26%] Building C object CMakeFiles/altair_core.dir/src/flight_data.c.o
+[ 28%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/list.c.o
+[ 30%] Building C object CMakeFiles/altair_core.dir/src/replay.c.o
+[ 32%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/queue.c.o
+[ 33%] Building C object CMakeFiles/altair_core.dir/src/telemetry.c.o
+[ 35%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/stream_buffer.c.o
+[ 37%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/tasks.c.o
+[ 41%] Linking C static library libaltair_core.a
+[ 41%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/timers.c.o
+[ 43%] Building C object third_party/FreeRTOS-Kernel/CMakeFiles/freertos_kernel.dir/portable/MemMang/heap_4.c.o
+[ 43%] Built target altair_core
+[ 45%] Linking C static library libfreertos_kernel.a
+[ 50%] Building C object CMakeFiles/test_arinc429_channel.dir/tests/test_arinc429_channel.c.o
+[ 50%] Building C object CMakeFiles/test_arinc429.dir/tests/test_arinc429.c.o
+[ 50%] Building C object CMakeFiles/test_afdx_redundancy.dir/tests/test_afdx_redundancy.c.o
+[ 50%] Built target freertos_kernel
+[ 52%] Linking C executable test_arinc429_channel
+[ 54%] Linking C executable test_arinc429
+[ 56%] Linking C executable test_afdx_redundancy
+[ 58%] Building C object CMakeFiles/test_telemetry.dir/tests/test_telemetry.c.o
+[ 60%] Linking C executable test_telemetry
+[ 60%] Built target test_arinc429
+[ 60%] Built target test_arinc429_channel
+[ 64%] Building C object CMakeFiles/test_flight_data.dir/tests/test_flight_data.c.o
+[ 64%] Building C object CMakeFiles/test_voter.dir/tests/test_voter.c.o
+[ 64%] Built target test_afdx_redundancy
+[ 66%] Building C object CMakeFiles/test_arinc429_integration.dir/tests/test_arinc429_integration.c.o
+[ 67%] Linking C executable test_voter
+[ 69%] Linking C executable test_flight_data
+[ 71%] Linking C executable test_arinc429_integration
+[ 71%] Built target test_telemetry
+[ 73%] Building C object CMakeFiles/test_replay.dir/tests/test_replay.c.o
+[ 73%] Built target test_flight_data
+[ 73%] Built target test_voter
+[ 75%] Linking C executable test_replay
+[ 79%] Building C object CMakeFiles/test_arinc429_tx.dir/tests/test_arinc429_tx.c.o
+[ 79%] Building C object CMakeFiles/test_arinc429_timing.dir/tests/test_arinc429_timing.c.o
+[ 79%] Built target test_arinc429_integration
+[ 81%] Linking C executable test_arinc429_timing
+[ 83%] Linking C executable test_arinc429_tx
+[ 84%] Building C object CMakeFiles/test_afdx.dir/tests/test_afdx.c.o
+[ 86%] Linking C executable test_afdx
+[ 86%] Built target test_replay
+[ 88%] Building C object CMakeFiles/test_health.dir/tests/test_health.c.o
+[ 88%] Built target test_arinc429_timing
+[ 90%] Linking C executable test_health
+[ 90%] Built target test_arinc429_tx
+[ 92%] Building C object CMakeFiles/test_diagnostics.dir/tests/test_diagnostics.c.o
+[ 94%] Building C object CMakeFiles/altair.dir/src/main.c.o
+[ 96%] Linking C executable test_diagnostics
+[ 96%] Built target test_afdx
+[ 98%] Building C object CMakeFiles/altair.dir/src/supervisor.c.o
+[100%] Linking C executable altair
+[100%] Built target test_health
+[100%] Built target test_diagnostics
+[100%] Built target altair

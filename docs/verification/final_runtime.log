@@ -1,0 +1,447 @@
+Flight source: data/processed/sr22_flight.csv records=4064 duration=4220000 ms speed=60x
+Source mode: FLIGHT REPLAY
+ALTAIR starting
+FreeRTOS kernel: V11.1.0
+ARINC 429 bus: 100 kbit/s
+
+AFDX: Redundant networks A and B
+[0 ms] FLIGHT: position=0 sample=0 age=0 state=PLAYING baro=67.7 ft IAS=0.00 kt pitch=nan roll=nan
+[0 ms] VOTER: FAILED -> NOMINAL mask=0x07
+[0 ms] HEALTH: Sensor WAITING -> OK
+[0 ms] HEALTH: Communication WAITING -> OK
+[0 ms] AFDX DATA: VALID
+[3 ms] RX: Word=0x00013883 label=203 altitude=78 ft
+[10 ms] HEALTH: Receiver WAITING -> OK
+[10 ms] DIAGNOSIS: INITIALIZING -> NOMINAL downstream_data_loss=NO
+[102 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[202 ms] RX: Word=0x00013883 label=203 altitude=78 ft
+[302 ms] RX: Word=0x00013483 label=203 altitude=77 ft
+[402 ms] RX: Word=0x00013483 label=203 altitude=77 ft
+[502 ms] RX: Word=0x00013483 label=203 altitude=77 ft
+[602 ms] RX: Word=0x80013083 label=203 altitude=76 ft
+[702 ms] RX: Word=0x80013083 label=203 altitude=76 ft
+[802 ms] RX: Word=0x80013083 label=203 altitude=76 ft
+[902 ms] RX: Word=0x00013483 label=203 altitude=77 ft
+[1000 ms] FLIGHT: position=60000 sample=60000 age=0 state=PLAYING baro=71.7 ft IAS=0.00 kt pitch=2.10 roll=-0.91
+[1000 ms] STATUS: Sensor state=OK heartbeats=11 timeouts=0
+[1000 ms] STATUS: Communication state=OK heartbeats=1001 timeouts=0
+[1000 ms] STATUS: Receiver state=OK heartbeats=10 timeouts=0
+[1000 ms] AFDX STATUS: state=NOMINAL sent=11 accepted=11 duplicates=11 sequence_errors=0
+[1000 ms] AFDX NETWORKS: A=UP delivered=11 dropped=0 | B=UP delivered=11 dropped=0
+[1002 ms] RX: Word=0x80014883 label=203 altitude=82 ft
+[1102 ms] RX: Word=0x80014483 label=203 altitude=81 ft
+[1202 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[1302 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[1402 ms] RX: Word=0x00014083 label=203 altitude=80 ft
+[1502 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[1602 ms] RX: Word=0x00014083 label=203 altitude=80 ft
+[1702 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[1802 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[1902 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2000 ms] FLIGHT: position=120000 sample=120000 age=0 state=PLAYING baro=68.7 ft IAS=0.00 kt pitch=2.48 roll=-0.60
+[2000 ms] STATUS: Sensor state=OK heartbeats=21 timeouts=0
+[2000 ms] STATUS: Communication state=OK heartbeats=2001 timeouts=0
+[2000 ms] STATUS: Receiver state=OK heartbeats=20 timeouts=0
+[2000 ms] AFDX STATUS: state=NOMINAL sent=21 accepted=21 duplicates=21 sequence_errors=0
+[2000 ms] AFDX NETWORKS: A=UP delivered=21 dropped=0 | B=UP delivered=21 dropped=0
+[2002 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2102 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2202 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2302 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2402 ms] RX: Word=0x00014083 label=203 altitude=80 ft
+[2502 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2602 ms] RX: Word=0x80013C83 label=203 altitude=79 ft
+[2702 ms] RX: Word=0x00014083 label=203 altitude=80 ft
+[2802 ms] RX: Word=0x00014083 label=203 altitude=80 ft
+[2902 ms] RX: Word=0x80026083 label=203 altitude=152 ft
+[3000 ms] INJECTION: Sensor interrupted
+[3000 ms] STATUS: Sensor state=OK heartbeats=30 timeouts=0
+[3000 ms] STATUS: Communication state=OK heartbeats=3001 timeouts=0
+[3000 ms] STATUS: Receiver state=OK heartbeats=30 timeouts=0
+[3000 ms] AFDX STATUS: state=NOMINAL sent=31 accepted=31 duplicates=31 sequence_errors=0
+[3000 ms] AFDX NETWORKS: A=UP delivered=31 dropped=0 | B=UP delivered=31 dropped=0
+[3050 ms] HEALTH: Sensor OK -> TIMEOUT
+[3050 ms] FAULT: Sensor timeout count=1
+[3050 ms] DIAGNOSIS: NOMINAL -> SENSOR_FAULT downstream_data_loss=NO
+[3100 ms] AFDX DATA: INVALID OR STALE
+[3110 ms] HEALTH: Receiver OK -> TIMEOUT
+[3110 ms] FAULT: Receiver timeout count=1
+[3110 ms] DIAGNOSIS: SENSOR_FAULT -> SENSOR_FAULT downstream_data_loss=YES
+[3350 ms] RECOVERY: Requesting sensor recovery attempt=1
+[3350 ms] RECOVERY: Sensor reinitialized
+[3350 ms] FLIGHT: position=201000 sample=201000 age=0 state=PLAYING baro=144.1 ft IAS=0.00 kt pitch=2.40 roll=-0.66
+[3352 ms] RX: Word=0x00026883 label=203 altitude=154 ft
+[3360 ms] HEALTH: Sensor TIMEOUT -> OK
+[3360 ms] HEALTH: Receiver TIMEOUT -> OK
+[3360 ms] DIAGNOSIS: SENSOR_FAULT -> NOMINAL downstream_data_loss=NO
+[3360 ms] RECOVERY: Sensor heartbeat restored
+[3400 ms] AFDX DATA: VALID
+[3452 ms] RX: Word=0x00026483 label=203 altitude=153 ft
+[3552 ms] RX: Word=0x80025C83 label=203 altitude=151 ft
+[3652 ms] RX: Word=0x00026483 label=203 altitude=153 ft
+[3752 ms] RX: Word=0x00026483 label=203 altitude=153 ft
+[3852 ms] RX: Word=0x00026483 label=203 altitude=153 ft
+[3952 ms] RX: Word=0x80027883 label=203 altitude=158 ft
+[4000 ms] STATUS: Sensor state=OK heartbeats=37 timeouts=1
+[4000 ms] STATUS: Communication state=OK heartbeats=4001 timeouts=0
+[4000 ms] STATUS: Receiver state=OK heartbeats=37 timeouts=1
+[4000 ms] AFDX STATUS: state=NOMINAL sent=38 accepted=38 duplicates=38 sequence_errors=0
+[4000 ms] AFDX NETWORKS: A=UP delivered=38 dropped=0 | B=UP delivered=38 dropped=0
+[4052 ms] RX: Word=0x80027483 label=203 altitude=157 ft
+[4152 ms] RX: Word=0x80027483 label=203 altitude=157 ft
+[4252 ms] RX: Word=0x00027083 label=203 altitude=156 ft
+[4350 ms] FLIGHT: position=261000 sample=261000 age=0 state=PLAYING baro=147.1 ft IAS=0.00 kt pitch=3.27 roll=0.23
+[4352 ms] RX: Word=0x80027483 label=203 altitude=157 ft
+[4452 ms] RX: Word=0x80027883 label=203 altitude=158 ft
+[4552 ms] RX: Word=0x80027483 label=203 altitude=157 ft
+[4652 ms] RX: Word=0x00027083 label=203 altitude=156 ft
+[4752 ms] RX: Word=0x00026883 label=203 altitude=154 ft
+[4852 ms] RX: Word=0x80026C83 label=203 altitude=155 ft
+[4952 ms] RX: Word=0x80026C83 label=203 altitude=155 ft
+[5000 ms] STATUS: Sensor state=OK heartbeats=47 timeouts=1
+[5000 ms] STATUS: Communication state=OK heartbeats=5001 timeouts=0
+[5000 ms] STATUS: Receiver state=OK heartbeats=47 timeouts=1
+[5000 ms] AFDX STATUS: state=NOMINAL sent=48 accepted=48 duplicates=48 sequence_errors=0
+[5000 ms] AFDX NETWORKS: A=UP delivered=48 dropped=0 | B=UP delivered=48 dropped=0
+[5052 ms] RX: Word=0x00027083 label=203 altitude=156 ft
+[5152 ms] RX: Word=0x00026883 label=203 altitude=154 ft
+[5252 ms] RX: Word=0x80026C83 label=203 altitude=155 ft
+[5350 ms] FLIGHT: position=321000 sample=321000 age=0 state=PLAYING baro=145.1 ft IAS=0.00 kt pitch=1.10 roll=0.30
+[5352 ms] RX: Word=0x80026C83 label=203 altitude=155 ft
+[5452 ms] RX: Word=0x80026C83 label=203 altitude=155 ft
+[5552 ms] RX: Word=0x00028083 label=203 altitude=160 ft
+[5652 ms] RX: Word=0x00028083 label=203 altitude=160 ft
+[5752 ms] RX: Word=0x00028083 label=203 altitude=160 ft
+[5852 ms] RX: Word=0x00028083 label=203 altitude=160 ft
+[5952 ms] RX: Word=0x00028C83 label=203 altitude=163 ft
+[6000 ms] STATUS: Sensor state=OK heartbeats=57 timeouts=1
+[6000 ms] STATUS: Communication state=OK heartbeats=6001 timeouts=0
+[6000 ms] STATUS: Receiver state=OK heartbeats=57 timeouts=1
+[6000 ms] AFDX INJECTION: Network A failed
+[6000 ms] AFDX STATE: NOMINAL -> DEGRADED
+[6000 ms] AFDX STATUS: state=DEGRADED sent=58 accepted=58 duplicates=57 sequence_errors=0
+[6000 ms] AFDX NETWORKS: A=DOWN delivered=57 dropped=1 | B=UP delivered=58 dropped=0
+[6052 ms] RX: Word=0x80029083 label=203 altitude=164 ft
+[6152 ms] RX: Word=0x00029483 label=203 altitude=165 ft
+[6252 ms] RX: Word=0x80029C83 label=203 altitude=167 ft
+[6350 ms] FLIGHT: position=381000 sample=381000 age=0 state=PLAYING baro=158.1 ft IAS=0.00 kt pitch=2.60 roll=-0.19
+[6352 ms] RX: Word=0x8002A083 label=203 altitude=168 ft
+[6452 ms] RX: Word=0x0002A883 label=203 altitude=170 ft
+[6552 ms] RX: Word=0x8002AC83 label=203 altitude=171 ft
+[6652 ms] RX: Word=0x0002B083 label=203 altitude=172 ft
+[6752 ms] RX: Word=0x0002A883 label=203 altitude=170 ft
+[6852 ms] RX: Word=0x0002B083 label=203 altitude=172 ft
+[6952 ms] RX: Word=0x8002B883 label=203 altitude=174 ft
+[7000 ms] STATUS: Sensor state=OK heartbeats=67 timeouts=1
+[7000 ms] STATUS: Communication state=OK heartbeats=7001 timeouts=0
+[7000 ms] STATUS: Receiver state=OK heartbeats=67 timeouts=1
+[7000 ms] AFDX STATUS: state=DEGRADED sent=68 accepted=68 duplicates=57 sequence_errors=0
+[7000 ms] AFDX NETWORKS: A=DOWN delivered=57 dropped=11 | B=UP delivered=68 dropped=0
+[7052 ms] RX: Word=0x0002BC83 label=203 altitude=175 ft
+[7152 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[7252 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[7350 ms] FLIGHT: position=441000 sample=441000 age=0 state=PLAYING baro=169.1 ft IAS=0.00 kt pitch=2.44 roll=-0.10
+[7352 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[7452 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[7552 ms] RX: Word=0x8002D883 label=203 altitude=182 ft
+[7652 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[7752 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[7852 ms] RX: Word=0x0002BC83 label=203 altitude=175 ft
+[7952 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[8000 ms] STATUS: Sensor state=OK heartbeats=77 timeouts=1
+[8000 ms] STATUS: Communication state=OK heartbeats=8001 timeouts=0
+[8000 ms] STATUS: Receiver state=OK heartbeats=77 timeouts=1
+[8000 ms] AFDX INJECTION: Network B failed
+[8000 ms] AFDX STATE: DEGRADED -> FAILED
+[8000 ms] AFDX: Frame lost on both networks
+[8000 ms] AFDX STATUS: state=FAILED sent=78 accepted=77 duplicates=57 sequence_errors=0
+[8000 ms] AFDX NETWORKS: A=DOWN delivered=57 dropped=21 | B=DOWN delivered=77 dropped=1
+[8052 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[8100 ms] AFDX: Frame lost on both networks
+[8152 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[8200 ms] AFDX: Frame lost on both networks
+[8252 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[8300 ms] AFDX: Frame lost on both networks
+[8350 ms] FLIGHT: position=501000 sample=501000 age=0 state=PLAYING baro=167.1 ft IAS=0.00 kt pitch=0.25 roll=0.21
+[8352 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[8400 ms] AFDX: Frame lost on both networks
+[8452 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[8500 ms] AFDX: Frame lost on both networks
+[8552 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[8600 ms] AFDX: Frame lost on both networks
+[8652 ms] RX: Word=0x8002E483 label=203 altitude=185 ft
+[8700 ms] AFDX: Frame lost on both networks
+[8752 ms] RX: Word=0x8002D883 label=203 altitude=182 ft
+[8800 ms] AFDX: Frame lost on both networks
+[8852 ms] RX: Word=0x8002D883 label=203 altitude=182 ft
+[8900 ms] AFDX: Frame lost on both networks
+[8952 ms] RX: Word=0x0002D083 label=203 altitude=180 ft
+[9000 ms] STATUS: Sensor state=OK heartbeats=87 timeouts=1
+[9000 ms] STATUS: Communication state=OK heartbeats=9001 timeouts=0
+[9000 ms] STATUS: Receiver state=OK heartbeats=87 timeouts=1
+[9000 ms] AFDX: Frame lost on both networks
+[9000 ms] AFDX STATUS: state=FAILED sent=88 accepted=77 duplicates=57 sequence_errors=0
+[9000 ms] AFDX NETWORKS: A=DOWN delivered=57 dropped=31 | B=DOWN delivered=77 dropped=11
+[9052 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[9100 ms] AFDX: Frame lost on both networks
+[9152 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[9200 ms] AFDX: Frame lost on both networks
+[9252 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[9300 ms] AFDX: Frame lost on both networks
+[9350 ms] FLIGHT: position=561000 sample=561000 age=0 state=PLAYING baro=169.1 ft IAS=0.00 kt pitch=0.16 roll=0.26
+[9352 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[9400 ms] AFDX: Frame lost on both networks
+[9452 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[9500 ms] AFDX: Frame lost on both networks
+[9552 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[9600 ms] AFDX: Frame lost on both networks
+[9652 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[9700 ms] AFDX: Frame lost on both networks
+[9752 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[9800 ms] AFDX: Frame lost on both networks
+[9852 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[9900 ms] AFDX: Frame lost on both networks
+[9952 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[10000 ms] STATUS: Sensor state=OK heartbeats=97 timeouts=1
+[10000 ms] STATUS: Communication state=OK heartbeats=10001 timeouts=0
+[10000 ms] STATUS: Receiver state=OK heartbeats=97 timeouts=1
+[10000 ms] AFDX INJECTION: Network A restored
+[10000 ms] AFDX STATE: FAILED -> DEGRADED
+[10000 ms] AFDX: Sequence discontinuity detected
+[10000 ms] AFDX STATUS: state=DEGRADED sent=98 accepted=78 duplicates=57 sequence_errors=1
+[10000 ms] AFDX NETWORKS: A=UP delivered=58 dropped=40 | B=DOWN delivered=77 dropped=21
+[10052 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[10152 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[10252 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[10350 ms] FLIGHT: position=621000 sample=621000 age=0 state=PLAYING baro=166.1 ft IAS=0.00 kt pitch=0.41 roll=0.18
+[10352 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[10452 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[10552 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[10652 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[10752 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[10852 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[10952 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[11000 ms] STATUS: Sensor state=OK heartbeats=107 timeouts=1
+[11000 ms] STATUS: Communication state=OK heartbeats=11001 timeouts=0
+[11000 ms] STATUS: Receiver state=OK heartbeats=107 timeouts=1
+[11000 ms] AFDX STATUS: state=DEGRADED sent=108 accepted=88 duplicates=57 sequence_errors=1
+[11000 ms] AFDX NETWORKS: A=UP delivered=68 dropped=40 | B=DOWN delivered=77 dropped=31
+[11052 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[11152 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[11252 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[11350 ms] FLIGHT: position=681000 sample=681000 age=0 state=PLAYING baro=166.1 ft IAS=0.00 kt pitch=0.73 roll=0.63
+[11352 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[11452 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[11552 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[11652 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[11752 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[11852 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[11952 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[12000 ms] STATUS: Sensor state=OK heartbeats=117 timeouts=1
+[12000 ms] STATUS: Communication state=OK heartbeats=12001 timeouts=0
+[12000 ms] STATUS: Receiver state=OK heartbeats=117 timeouts=1
+[12000 ms] AFDX INJECTION: Network B restored
+[12000 ms] AFDX STATE: DEGRADED -> NOMINAL
+[12000 ms] AFDX STATUS: state=NOMINAL sent=118 accepted=98 duplicates=58 sequence_errors=1
+[12000 ms] AFDX NETWORKS: A=UP delivered=78 dropped=40 | B=UP delivered=78 dropped=40
+[12052 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[12152 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[12252 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[12350 ms] FLIGHT: position=741000 sample=741000 age=0 state=PLAYING baro=166.1 ft IAS=0.00 kt pitch=0.70 roll=0.66
+[12352 ms] RX: Word=0x8002C083 label=203 altitude=176 ft
+[12452 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[12552 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[12652 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[12752 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[12852 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[12952 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[13000 ms] STATUS: Sensor state=OK heartbeats=127 timeouts=1
+[13000 ms] STATUS: Communication state=OK heartbeats=13001 timeouts=0
+[13000 ms] STATUS: Receiver state=OK heartbeats=127 timeouts=1
+[13000 ms] AFDX STATUS: state=NOMINAL sent=128 accepted=108 duplicates=68 sequence_errors=1
+[13000 ms] AFDX NETWORKS: A=UP delivered=88 dropped=40 | B=UP delivered=88 dropped=40
+[13052 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[13152 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[13252 ms] RX: Word=0x8002CC83 label=203 altitude=179 ft
+[13350 ms] FLIGHT: position=801000 sample=801000 age=0 state=PLAYING baro=168.1 ft IAS=0.00 kt pitch=0.73 roll=0.68
+[13352 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[13452 ms] RX: Word=0x8002D883 label=203 altitude=182 ft
+[13552 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[13652 ms] RX: Word=0x0002C483 label=203 altitude=177 ft
+[13752 ms] RX: Word=0x0002C883 label=203 altitude=178 ft
+[13852 ms] RX: Word=0x0002EC83 label=203 altitude=187 ft
+[13952 ms] RX: Word=0x0002DC83 label=203 altitude=183 ft
+[14000 ms] STATUS: Sensor state=OK heartbeats=137 timeouts=1
+[14000 ms] STATUS: Communication state=OK heartbeats=14001 timeouts=0
+[14000 ms] STATUS: Receiver state=OK heartbeats=137 timeouts=1
+[14000 ms] AFDX STATUS: state=NOMINAL sent=138 accepted=118 duplicates=78 sequence_errors=1
+[14000 ms] AFDX NETWORKS: A=UP delivered=98 dropped=40 | B=UP delivered=98 dropped=40
+[14050 ms] VOTER: NOMINAL -> DEGRADED mask=0x03
+[14052 ms] RX: Word=0x0002E083 label=203 altitude=184 ft
+[14152 ms] RX: Word=0x8002D483 label=203 altitude=181 ft
+[14252 ms] RX: Word=0x80028883 label=203 altitude=162 ft
+[14350 ms] FLIGHT: position=861000 sample=861000 age=0 state=PLAYING baro=153.1 ft IAS=90.20 kt pitch=5.92 roll=0.33
+[14352 ms] RX: Word=0x80027883 label=203 altitude=158 ft
+[14452 ms] RX: Word=0x80037C83 label=203 altitude=223 ft
+[14552 ms] RX: Word=0x0004D083 label=203 altitude=308 ft
+[14652 ms] RX: Word=0x00059C83 label=203 altitude=359 ft
+[14752 ms] RX: Word=0x8006B083 label=203 altitude=428 ft
+[14852 ms] RX: Word=0x00085483 label=203 altitude=533 ft
+[14952 ms] RX: Word=0x8009F483 label=203 altitude=637 ft
+[15000 ms] STATUS: Sensor state=OK heartbeats=147 timeouts=1
+[15000 ms] STATUS: Communication state=OK heartbeats=15001 timeouts=0
+[15000 ms] STATUS: Receiver state=OK heartbeats=147 timeouts=1
+[15000 ms] AFDX STATUS: state=NOMINAL sent=148 accepted=128 duplicates=88 sequence_errors=1
+[15000 ms] AFDX NETWORKS: A=UP delivered=108 dropped=40 | B=UP delivered=108 dropped=40
+[15052 ms] RX: Word=0x000B8083 label=203 altitude=736 ft
+[15152 ms] RX: Word=0x000D2C83 label=203 altitude=843 ft
+[15252 ms] RX: Word=0x800EA083 label=203 altitude=936 ft
+[15350 ms] FLIGHT: position=921000 sample=921000 age=0 state=PLAYING baro=1005.1 ft IAS=120.96 kt pitch=5.53 roll=3.82
+[15352 ms] RX: Word=0x800FC883 label=203 altitude=1010 ft
+[15452 ms] RX: Word=0x0010F483 label=203 altitude=1085 ft
+[15552 ms] RX: Word=0x00122483 label=203 altitude=1161 ft
+[15652 ms] RX: Word=0x0012D483 label=203 altitude=1205 ft
+[15752 ms] RX: Word=0x0013A483 label=203 altitude=1257 ft
+[15852 ms] RX: Word=0x00144483 label=203 altitude=1297 ft
+[15952 ms] RX: Word=0x80151483 label=203 altitude=1349 ft
+[16000 ms] STATUS: Sensor state=OK heartbeats=157 timeouts=1
+[16000 ms] STATUS: Communication state=OK heartbeats=16001 timeouts=0
+[16000 ms] STATUS: Receiver state=OK heartbeats=157 timeouts=1
+[16000 ms] AFDX STATUS: state=NOMINAL sent=158 accepted=138 duplicates=98 sequence_errors=1
+[16000 ms] AFDX NETWORKS: A=UP delivered=118 dropped=40 | B=UP delivered=118 dropped=40
+[16050 ms] VOTER: DEGRADED -> FAILED mask=0x00
+[16100 ms] AFDX DATA: INVALID OR STALE
+[16160 ms] HEALTH: Receiver OK -> TIMEOUT
+[16160 ms] FAULT: Receiver timeout count=2
+[16160 ms] DIAGNOSIS: NOMINAL -> RECEIVER_DATA_LOSS downstream_data_loss=NO
+[16350 ms] FLIGHT: position=981000 sample=981000 age=0 state=PLAYING baro=1629.1 ft IAS=123.27 kt pitch=6.14 roll=-0.24
+[17000 ms] STATUS: Sensor state=OK heartbeats=167 timeouts=1
+[17000 ms] STATUS: Communication state=OK heartbeats=17001 timeouts=0
+[17000 ms] STATUS: Receiver state=TIMEOUT heartbeats=157 timeouts=2
+[17000 ms] AFDX STATUS: state=NOMINAL sent=158 accepted=138 duplicates=98 sequence_errors=1
+[17000 ms] AFDX NETWORKS: A=UP delivered=118 dropped=40 | B=UP delivered=118 dropped=40
+[17350 ms] FLIGHT: position=1041000 sample=1041000 age=0 state=PLAYING baro=2207.9 ft IAS=122.59 kt pitch=6.57 roll=-2.87
+[18000 ms] STATUS: Sensor state=OK heartbeats=177 timeouts=1
+[18000 ms] STATUS: Communication state=OK heartbeats=18001 timeouts=0
+[18000 ms] STATUS: Receiver state=TIMEOUT heartbeats=157 timeouts=2
+[18000 ms] AFDX STATUS: state=NOMINAL sent=158 accepted=138 duplicates=98 sequence_errors=1
+[18000 ms] AFDX NETWORKS: A=UP delivered=118 dropped=40 | B=UP delivered=118 dropped=40
+[18050 ms] VOTER: FAILED -> DEGRADED mask=0x03
+[18052 ms] RX: Word=0x80287C83 label=203 altitude=2591 ft
+[18060 ms] HEALTH: Receiver TIMEOUT -> OK
+[18060 ms] DIAGNOSIS: RECEIVER_DATA_LOSS -> NOMINAL downstream_data_loss=NO
+[18100 ms] AFDX DATA: VALID
+[18152 ms] RX: Word=0x00291C83 label=203 altitude=2631 ft
+[18252 ms] RX: Word=0x8029E883 label=203 altitude=2682 ft
+[18350 ms] FLIGHT: position=1101000 sample=1101000 age=0 state=PLAYING baro=2726.9 ft IAS=119.59 kt pitch=4.91 roll=-0.08
+[18352 ms] RX: Word=0x002AB083 label=203 altitude=2732 ft
+[18452 ms] RX: Word=0x002B6C83 label=203 altitude=2779 ft
+[18552 ms] RX: Word=0x802C3083 label=203 altitude=2828 ft
+[18652 ms] RX: Word=0x002CE083 label=203 altitude=2872 ft
+[18752 ms] RX: Word=0x002D8483 label=203 altitude=2913 ft
+[18852 ms] RX: Word=0x802E4083 label=203 altitude=2960 ft
+[18952 ms] RX: Word=0x802F0083 label=203 altitude=3008 ft
+[19000 ms] STATUS: Sensor state=OK heartbeats=187 timeouts=1
+[19000 ms] STATUS: Communication state=OK heartbeats=19001 timeouts=0
+[19000 ms] STATUS: Receiver state=OK heartbeats=167 timeouts=2
+[19000 ms] AFDX STATUS: state=NOMINAL sent=168 accepted=148 duplicates=108 sequence_errors=1
+[19000 ms] AFDX NETWORKS: A=UP delivered=128 dropped=40 | B=UP delivered=128 dropped=40
+[19052 ms] RX: Word=0x002FBC83 label=203 altitude=3055 ft
+[19152 ms] RX: Word=0x00307483 label=203 altitude=3101 ft
+[19252 ms] RX: Word=0x80311883 label=203 altitude=3142 ft
+[19350 ms] FLIGHT: position=1161000 sample=1160000 age=1000 state=PLAYING baro=3167.9 ft IAS=119.60 kt pitch=4.43 roll=-0.11
+[19352 ms] RX: Word=0x00319483 label=203 altitude=3173 ft
+[19452 ms] RX: Word=0x00323483 label=203 altitude=3213 ft
+[19552 ms] RX: Word=0x0032E083 label=203 altitude=3256 ft
+[19652 ms] RX: Word=0x8033A883 label=203 altitude=3306 ft
+[19752 ms] RX: Word=0x00347C83 label=203 altitude=3359 ft
+[19852 ms] RX: Word=0x80354083 label=203 altitude=3408 ft
+[19952 ms] RX: Word=0x0035E483 label=203 altitude=3449 ft
+[20000 ms] STATUS: Sensor state=OK heartbeats=197 timeouts=1
+[20000 ms] STATUS: Communication state=OK heartbeats=20001 timeouts=0
+[20000 ms] STATUS: Receiver state=OK heartbeats=177 timeouts=2
+[20000 ms] AFDX STATUS: state=NOMINAL sent=178 accepted=158 duplicates=118 sequence_errors=1
+[20000 ms] AFDX NETWORKS: A=UP delivered=138 dropped=40 | B=UP delivered=138 dropped=40
+[20050 ms] VOTER: DEGRADED -> NOMINAL mask=0x07
+[20052 ms] RX: Word=0x0036C083 label=203 altitude=3504 ft
+[20152 ms] RX: Word=0x00377083 label=203 altitude=3548 ft
+[20252 ms] RX: Word=0x8037FC83 label=203 altitude=3583 ft
+[20350 ms] FLIGHT: position=1221000 sample=1221000 age=0 state=PLAYING baro=3601.9 ft IAS=120.92 kt pitch=5.15 roll=-0.03
+[20352 ms] RX: Word=0x00387083 label=203 altitude=3612 ft
+[20452 ms] RX: Word=0x80393483 label=203 altitude=3661 ft
+[20552 ms] RX: Word=0x0039E483 label=203 altitude=3705 ft
+[20652 ms] RX: Word=0x003A8883 label=203 altitude=3746 ft
+[20752 ms] RX: Word=0x803B5083 label=203 altitude=3796 ft
+[20852 ms] RX: Word=0x003C3C83 label=203 altitude=3855 ft
+[20952 ms] RX: Word=0x003D2083 label=203 altitude=3912 ft
+[21000 ms] STATUS: Sensor state=OK heartbeats=207 timeouts=1
+[21000 ms] STATUS: Communication state=OK heartbeats=21001 timeouts=0
+[21000 ms] STATUS: Receiver state=OK heartbeats=187 timeouts=2
+[21000 ms] AFDX STATUS: state=NOMINAL sent=188 accepted=168 duplicates=128 sequence_errors=1
+[21000 ms] AFDX NETWORKS: A=UP delivered=148 dropped=40 | B=UP delivered=148 dropped=40
+[21052 ms] RX: Word=0x803E0C83 label=203 altitude=3971 ft
+[21152 ms] RX: Word=0x003EE083 label=203 altitude=4024 ft
+[21252 ms] RX: Word=0x003F7483 label=203 altitude=4061 ft
+[21350 ms] FLIGHT: position=1281000 sample=1281000 age=0 state=PLAYING baro=4094.9 ft IAS=120.40 kt pitch=4.84 roll=0.31
+[21352 ms] RX: Word=0x80402483 label=203 altitude=4105 ft
+[21452 ms] RX: Word=0x8040FC83 label=203 altitude=4159 ft
+[21552 ms] RX: Word=0x0041E483 label=203 altitude=4217 ft
+[21652 ms] RX: Word=0x0042B883 label=203 altitude=4270 ft
+[21752 ms] RX: Word=0x80436C83 label=203 altitude=4315 ft
+[21852 ms] RX: Word=0x0043F883 label=203 altitude=4350 ft
+[21952 ms] RX: Word=0x0044B483 label=203 altitude=4397 ft
+[22000 ms] STATUS: Sensor state=OK heartbeats=217 timeouts=1
+[22000 ms] STATUS: Communication state=OK heartbeats=22001 timeouts=0
+[22000 ms] STATUS: Receiver state=OK heartbeats=197 timeouts=2
+[22000 ms] AFDX STATUS: state=NOMINAL sent=198 accepted=178 duplicates=138 sequence_errors=1
+[22000 ms] AFDX NETWORKS: A=UP delivered=158 dropped=40 | B=UP delivered=158 dropped=40
+[22052 ms] RX: Word=0x80456083 label=203 altitude=4440 ft
+[22152 ms] RX: Word=0x80464883 label=203 altitude=4498 ft
+[22252 ms] RX: Word=0x80469083 label=203 altitude=4516 ft
+[22350 ms] FLIGHT: position=1341000 sample=1341000 age=0 state=PLAYING baro=4508.9 ft IAS=126.67 kt pitch=2.13 roll=0.01
+[22352 ms] RX: Word=0x80469C83 label=203 altitude=4519 ft
+[22452 ms] RX: Word=0x00468C83 label=203 altitude=4515 ft
+[22552 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[22652 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[22752 ms] RX: Word=0x00467C83 label=203 altitude=4511 ft
+[22852 ms] RX: Word=0x80467483 label=203 altitude=4509 ft
+[22952 ms] RX: Word=0x80467483 label=203 altitude=4509 ft
+[23000 ms] STATUS: Sensor state=OK heartbeats=227 timeouts=1
+[23000 ms] STATUS: Communication state=OK heartbeats=23001 timeouts=0
+[23000 ms] STATUS: Receiver state=OK heartbeats=207 timeouts=2
+[23000 ms] AFDX STATUS: state=NOMINAL sent=208 accepted=188 duplicates=148 sequence_errors=1
+[23000 ms] AFDX NETWORKS: A=UP delivered=168 dropped=40 | B=UP delivered=168 dropped=40
+[23052 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[23152 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[23252 ms] RX: Word=0x80467483 label=203 altitude=4509 ft
+[23350 ms] FLIGHT: position=1401000 sample=1401000 age=0 state=PLAYING baro=4501.9 ft IAS=136.79 kt pitch=1.92 roll=-0.14
+[23352 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[23452 ms] RX: Word=0x80467883 label=203 altitude=4510 ft
+[23552 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[23652 ms] RX: Word=0x00467C83 label=203 altitude=4511 ft
+[23752 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[23852 ms] RX: Word=0x80468483 label=203 altitude=4513 ft
+[23952 ms] RX: Word=0x80467883 label=203 altitude=4510 ft
+[24000 ms] STATUS: Sensor state=OK heartbeats=237 timeouts=1
+[24000 ms] STATUS: Communication state=OK heartbeats=24001 timeouts=0
+[24000 ms] STATUS: Receiver state=OK heartbeats=217 timeouts=2
+[24000 ms] AFDX STATUS: state=NOMINAL sent=218 accepted=198 duplicates=158 sequence_errors=1
+[24000 ms] AFDX NETWORKS: A=UP delivered=178 dropped=40 | B=UP delivered=178 dropped=40
+[24052 ms] RX: Word=0x80467883 label=203 altitude=4510 ft
+[24152 ms] RX: Word=0x00468083 label=203 altitude=4512 ft
+[24252 ms] RX: Word=0x00469883 label=203 altitude=4518 ft
+[24350 ms] FLIGHT: position=1461000 sample=1461000 age=0 state=PLAYING baro=4507.1 ft IAS=139.15 kt pitch=1.56 roll=1.36
+[24352 ms] RX: Word=0x00469483 label=203 altitude=4517 ft
+[24452 ms] RX: Word=0x80467483 label=203 altitude=4509 ft
+[24552 ms] RX: Word=0x80467883 label=203 altitude=4510 ft
+[24652 ms] RX: Word=0x00467C83 label=203 altitude=4511 ft
+[24752 ms] RX: Word=0x00467C83 label=203 altitude=4511 ft
+[24852 ms] RX: Word=0x00468C83 label=203 altitude=4515 ft
+[24952 ms] RX: Word=0x80467483 label=203 altitude=4509 ft
+[25000 ms] STATUS: Sensor state=OK heartbeats=247 timeouts=1
+[25000 ms] STATUS: Communication state=OK heartbeats=25001 timeouts=0
+[25000 ms] STATUS: Receiver state=OK heartbeats=227 timeouts=2
+[25000 ms] AFDX STATUS: state=NOMINAL sent=228 accepted=208 duplicates=168 sequence_errors=1
+[25000 ms] AFDX NETWORKS: A=UP delivered=188 dropped=40 | B=UP delivered=188 dropped=40
+[25052 ms] RX: Word=0x00468C83 label=203 altitude=4515 ft
+[25152 ms] RX: Word=0x00468083 label=203 altitude=4512 ft

@@ -1,0 +1,32 @@
+Internal ctest changing into directory: /home/sankara/ALTAIR/build
+Test project /home/sankara/ALTAIR/build
+      Start  1: ARINC429
+ 1/13 Test  #1: ARINC429 .........................   Passed    0.00 sec
+      Start  2: AFDX_Redundancy
+ 2/13 Test  #2: AFDX_Redundancy ..................   Passed    0.00 sec
+      Start  3: ARINC429_Channel
+ 3/13 Test  #3: ARINC429_Channel .................   Passed    0.00 sec
+      Start  4: Telemetry
+ 4/13 Test  #4: Telemetry ........................   Passed    0.00 sec
+      Start  5: Sensor_Voter
+ 5/13 Test  #5: Sensor_Voter .....................   Passed    0.00 sec
+      Start  6: Flight_Data
+ 6/13 Test  #6: Flight_Data ......................   Passed    0.01 sec
+      Start  7: ARINC429_Integration
+ 7/13 Test  #7: ARINC429_Integration .............   Passed    0.00 sec
+      Start  8: Flight_Replay
+ 8/13 Test  #8: Flight_Replay ....................   Passed    0.00 sec
+      Start  9: ARINC429_Timing
+ 9/13 Test  #9: ARINC429_Timing ..................   Passed    0.00 sec
+      Start 10: ARINC429_Transmitter
+10/13 Test #10: ARINC429_Transmitter .............   Passed    0.00 sec
+      Start 11: AFDX_Virtual_Link
+11/13 Test #11: AFDX_Virtual_Link ................   Passed    0.00 sec
+      Start 12: Health_Monitor
+12/13 Test #12: Health_Monitor ...................   Passed    0.00 sec
+      Start 13: Diagnostics
+13/13 Test #13: Diagnostics ......................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 13
+
+Total Test time (real) =   0.04 sec

@@ -1,0 +1,30 @@
+# build artifacts
+build/
+*.o
+*.a
+*.elf
+*.bin
+
+# editor files
+.vscode/
+
+# python artifacts
+__pycache__/
+*.pyc
+.venv/
+
+# flight datasets
+data/raw/*
+data/processed/*
+# frontend generated files
+node_modules/
+dist/
+*.tsbuildinfo
+
+# frontend local configuration
+.env.local
+.env.*.local
+
+# Windows download metadata
+*:Zone.Identifier
+*:Zone.Identifier:*
